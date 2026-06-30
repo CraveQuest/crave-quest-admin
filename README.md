@@ -39,7 +39,7 @@ Both apps read and write to the same Firestore database, enabling real-time orde
 ## 📸 Screenshots
 
 <img width="788" height="1600" alt="WhatsApp Image 2026-07-01 at 12 04 07 AM" src="https://github.com/user-attachments/assets/67b5ede9-2c5e-4925-bfa4-b698cb7c7039" />
-<img width="788" height="1600" alt="WhatsApp Image 2026-07-01 at 12 04 07 AM" src="https://github.com/user-attachments/assets/09d5045c-74e0-4647-863e-cb97788e11b8" />
+<img width="1080" height="971" alt="image" src="https://github.com/user-attachments/assets/555ab672-938f-478c-9277-e13443222b0f" />
 <img width="843" height="1600" alt="image" src="https://github.com/user-attachments/assets/94f83f82-e289-4cc0-89e6-c3866e857038" />
 <img width="1080" height="1128" alt="image" src="https://github.com/user-attachments/assets/e63227c8-9820-40d4-92f8-c4b1fbf95560" />
 <img width="788" height="1600" alt="image" src="https://github.com/user-attachments/assets/7edf3112-af91-4bc8-b8e5-59bb3a5e578a" />
